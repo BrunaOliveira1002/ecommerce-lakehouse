@@ -221,3 +221,26 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# ===== ecommerce-lakehouse =====
+
+# Dados do Olist e arquivos gerados localmente (dados não vão para o Git)
+data/
+*.csv
+*.parquet
+
+# Exceção: o .env.example DEVE ir para o Git (modelo sem segredos)
+!.env.example
+
+# Airflow: logs e arquivos gerados ao rodar
+airflow/logs/
+airflow/plugins/__pycache__/
+airflow/airflow.db
+
+# Docker: dados persistidos dos bancos
+docker/volumes/
+
+# Editor e sistema operacional
+.vscode/
+Thumbs.db
+.DS_Store
