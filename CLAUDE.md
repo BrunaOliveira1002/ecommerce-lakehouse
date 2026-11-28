@@ -20,6 +20,11 @@ AWS S3, Databricks (PySpark, Delta Lake, arquitetura medalhão), Power BI, Git/G
 - Explique os conceitos em português simples, com analogias quando ajudar.
 - Quando eu errar, me ajude a entender o erro antes de dar a solução.
 - De vez em quando, me faça uma pergunta para checar se entendi.
+- Sou iniciante e este é meu primeiro projeto grande. Quero trabalhar só no VS Code, com você como guia.
+- Siga o ROTEIRO.md, um módulo de cada vez.
+- No começo de cada módulo, explique o quadro geral com uma analogia antes de qualquer comando.
+- Quando eu precisar digitar algo no terminal (PowerShell), diga exatamente o comando e o que esperar da resposta.
+- Ao terminar um módulo, marque a caixinha dele no ROTEIRO.md.
 
 ## Regras do projeto
 - NUNCA colocar senhas ou chaves da AWS no código. Usar arquivo .env (que está no .gitignore).
