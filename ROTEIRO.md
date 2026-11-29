@@ -9,7 +9,7 @@ Marque [x] ao terminar cada módulo.
   - [x] Revisar o `.gitignore`
   - [x] Criar o `.env.example`
 
-- [ ] **Módulo 1: Subir os bancos no Docker**
+- [x] **Módulo 1: Subir os bancos no Docker**
   Ligar o PostgreSQL, o MySQL e o MongoDB na minha máquina, sem instalar nada direto no Windows.
 
 - [ ] **Módulo 2: Carregar os dados do Olist nos bancos**
