@@ -12,7 +12,7 @@ Marque [x] ao terminar cada módulo.
 - [x] **Módulo 1: Subir os bancos no Docker**
   Ligar o PostgreSQL, o MySQL e o MongoDB na minha máquina, sem instalar nada direto no Windows.
 
-- [ ] **Módulo 2: Carregar os dados do Olist nos bancos**
+- [x] **Módulo 2: Carregar os dados do Olist nos bancos**
   Colocar os dados reais de e-commerce do Olist nos bancos, simulando os sistemas de uma loja.
 
 - [ ] **Módulo 3: Explorar os dados no Jupyter com Pandas**
