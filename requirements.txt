@@ -5,3 +5,4 @@ PyMySQL==1.1.1
 cryptography==43.0.3
 pymongo==4.10.1
 python-dotenv==1.0.1
+ipykernel==6.29.5
