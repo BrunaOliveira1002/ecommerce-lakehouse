@@ -15,7 +15,7 @@ Marque [x] ao terminar cada módulo.
 - [x] **Módulo 2: Carregar os dados do Olist nos bancos**
   Colocar os dados reais de e-commerce do Olist nos bancos, simulando os sistemas de uma loja.
 
-- [ ] **Módulo 3: Explorar os dados no Jupyter com Pandas**
+- [x] **Módulo 3: Explorar os dados no Jupyter com Pandas**
   Conhecer os dados antes de mexer neles: tabelas, colunas, problemas e curiosidades.
 
 - [ ] **Módulo 4: Extrair dos bancos e salvar no S3 (Data Lake)**
