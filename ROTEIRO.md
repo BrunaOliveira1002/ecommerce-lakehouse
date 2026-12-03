@@ -21,7 +21,7 @@ Marque [x] ao terminar cada módulo.
 - [x] **Módulo 4: Extrair dos bancos e salvar no S3 (Data Lake)**
   Copiar os dados dos bancos para o S3, o "depósito central" na nuvem.
 
-- [ ] **Módulo 5: Orquestrar com Airflow**
+- [x] **Módulo 5: Orquestrar com Airflow**
   Automatizar o pipeline para que as etapas rodem sozinhas, na ordem e no horário certos.
 
 - [ ] **Módulo 6: Lakehouse no Databricks (Bronze, Silver, Gold)**
