@@ -18,7 +18,7 @@ Marque [x] ao terminar cada módulo.
 - [x] **Módulo 3: Explorar os dados no Jupyter com Pandas**
   Conhecer os dados antes de mexer neles: tabelas, colunas, problemas e curiosidades.
 
-- [ ] **Módulo 4: Extrair dos bancos e salvar no S3 (Data Lake)**
+- [x] **Módulo 4: Extrair dos bancos e salvar no S3 (Data Lake)**
   Copiar os dados dos bancos para o S3, o "depósito central" na nuvem.
 
 - [ ] **Módulo 5: Orquestrar com Airflow**
