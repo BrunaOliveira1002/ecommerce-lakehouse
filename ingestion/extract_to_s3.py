@@ -54,7 +54,7 @@ def get_mongo_database():
 
 def upload_parquet(df, source, table, ingestion_date):
     buffer = io.BytesIO()
-    df.to_parquet(buffer, index=False)
+    df.to_parquet(buffer, index=False, coerce_timestamps="us", allow_truncated_timestamps=True)
 
     bucket = os.environ["S3_BUCKET_NAME"]
     key = f"raw/{source}/{table}/ingestion_date={ingestion_date}/{table}.parquet"
