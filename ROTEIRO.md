@@ -24,7 +24,7 @@ Marque [x] ao terminar cada módulo.
 - [x] **Módulo 5: Orquestrar com Airflow**
   Automatizar o pipeline para que as etapas rodem sozinhas, na ordem e no horário certos.
 
-- [ ] **Módulo 6: Lakehouse no Databricks (Bronze, Silver, Gold)**
+- [x] **Módulo 6: Lakehouse no Databricks (Bronze, Silver, Gold)**
   Transformar os dados com PySpark em três camadas: bruto, limpo e pronto para o negócio.
 
 - [ ] **Módulo 7: Qualidade de dados e histórico (SCD2)**
