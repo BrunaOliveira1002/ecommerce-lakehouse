@@ -27,7 +27,7 @@ Marque [x] ao terminar cada módulo.
 - [x] **Módulo 6: Lakehouse no Databricks (Bronze, Silver, Gold)**
   Transformar os dados com PySpark em três camadas: bruto, limpo e pronto para o negócio.
 
-- [ ] **Módulo 7: Qualidade de dados e histórico (SCD2)**
+- [x] **Módulo 7: Qualidade de dados e histórico (SCD2)**
   Verificar se os dados estão corretos e guardar o histórico das mudanças, como o endereço antigo de um cliente.
 
 - [ ] **Módulo 8: Dashboards no Databricks e Power BI**
