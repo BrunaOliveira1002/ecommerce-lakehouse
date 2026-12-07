@@ -237,6 +237,10 @@ airflow/logs/
 airflow/plugins/__pycache__/
 airflow/airflow.db
 
+# Power BI: o .pbix guarda uma cópia dos dados (modo Importar).
+# Vai para o Git só o modelo .pbit (sem dados).
+*.pbix
+
 # Docker: dados persistidos dos bancos
 docker/volumes/
 
