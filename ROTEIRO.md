@@ -30,7 +30,7 @@ Marque [x] ao terminar cada módulo.
 - [x] **Módulo 7: Qualidade de dados e histórico (SCD2)**
   Verificar se os dados estão corretos e guardar o histórico das mudanças, como o endereço antigo de um cliente.
 
-- [ ] **Módulo 8: Dashboards no Databricks e Power BI**
+- [x] **Módulo 8: Dashboards no Databricks e Power BI**
   Transformar os dados da camada Gold em gráficos que respondem perguntas do negócio.
 
 - [ ] **Módulo 9: CI/CD, testes e README de portfólio**
