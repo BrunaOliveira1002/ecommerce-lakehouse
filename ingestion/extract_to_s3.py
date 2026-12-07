@@ -52,12 +52,16 @@ def get_mongo_database():
     return client[os.environ["MONGO_DATABASE"]]
 
 
+def build_s3_key(source, table, ingestion_date):
+    return f"raw/{source}/{table}/ingestion_date={ingestion_date}/{table}.parquet"
+
+
 def upload_parquet(df, source, table, ingestion_date):
     buffer = io.BytesIO()
     df.to_parquet(buffer, index=False, coerce_timestamps="us", allow_truncated_timestamps=True)
 
     bucket = os.environ["S3_BUCKET_NAME"]
-    key = f"raw/{source}/{table}/ingestion_date={ingestion_date}/{table}.parquet"
+    key = build_s3_key(source, table, ingestion_date)
 
     s3 = boto3.client("s3", region_name=os.environ["AWS_REGION"])
     s3.put_object(Bucket=bucket, Key=key, Body=buffer.getvalue())
