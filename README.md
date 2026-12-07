@@ -62,7 +62,7 @@ As consultas do dashboard estão em [`dashboard_queries.sql`](sql/databricks/das
 ## Insights de negócio
 
 - **Atraso derruba a satisfação:** pedidos entregues no prazo têm nota média **4,29**; pedidos atrasados, **2,27**.
-- **93% das entregas chegam no prazo**, então os ~7% atrasados concentram boa parte das notas ruins.
+- **93% das entregas chegam no prazo** (contando pedidos entregues, não itens).
 - **São Paulo concentra o faturamento:** mais de R$ 5 milhões, cerca de 3 vezes o segundo estado (RJ).
 - **Black Friday:** o pico de vendas é em nov/2017, perto de R$ 1 milhão no mês.
 - **Saúde e beleza** é a categoria que mais fatura, seguida de relógios/presentes e cama/mesa/banho.
@@ -75,6 +75,21 @@ As consultas do dashboard estão em [`dashboard_queries.sql`](sql/databricks/das
 - **Segurança:** nenhuma senha ou chave no código. Usamos `.env` local (no `.gitignore`), secret scope no Databricks e um usuário IAM com acesso só ao bucket do projeto.
 - **Custo zero na nuvem:** bancos e Airflow rodam no Docker local; na AWS só existe o bucket S3.
 - **CI:** cada push roda os testes no GitHub Actions.
+
+## Próximos passos
+
+O que eu faria para levar o projeto adiante:
+
+- **Usar o histórico SCD2 na fato:** hoje a `fact_sales` liga com a `dim_sellers`
+  (endereço atual). O próximo passo é um *join point-in-time* com a `dim_sellers_history`,
+  para cada venda pegar o endereço do vendedor **na data da compra**.
+- **Mais testes:** testar o `upload_parquet` com um S3 simulado (mock) e checar se
+  a DAG do Airflow carrega sem erros.
+- **Orquestração completa:** fazer o Airflow disparar também os notebooks do
+  Databricks (Bronze → Gold) depois da extração.
+- **CD:** publicar os notebooks no Databricks automaticamente a cada push na `main`.
+- **Carga incremental:** hoje cada extração copia as tabelas inteiras. Com volumes
+  maiores, o ideal é extrair só o que mudou.
 
 ## Tecnologias
 
