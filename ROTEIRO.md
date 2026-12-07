@@ -33,5 +33,5 @@ Marque [x] ao terminar cada módulo.
 - [x] **Módulo 8: Dashboards no Databricks e Power BI**
   Transformar os dados da camada Gold em gráficos que respondem perguntas do negócio.
 
-- [ ] **Módulo 9: CI/CD, testes e README de portfólio**
+- [x] **Módulo 9: CI/CD, testes e README de portfólio**
   Testar o código automaticamente e apresentar o projeto de forma profissional no GitHub.
